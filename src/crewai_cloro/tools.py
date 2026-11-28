@@ -17,13 +17,14 @@ API_KEY_ENV = EnvVar(
 # Bing Search and Bing AI Mode refuse a query longer than this after URL encoding.
 BING_PROMPT_LIMIT = 3500
 
-Engine = Literal["google_ai_mode", "bing_ai_mode", "chatgpt", "gemini"]
+Engine = Literal["google_ai_mode", "bing_ai_mode", "chatgpt", "gemini", "meta_ai"]
 
 _ENGINES: dict[str, tuple[str, str]] = {
     "google_ai_mode": ("/v1/monitor/aimode", "Google AI Mode"),
     "bing_ai_mode": ("/v1/monitor/bing/aimode", "Bing AI Mode (Copilot Search in Bing)"),
     "chatgpt": ("/v1/monitor/chatgpt", "ChatGPT"),
     "gemini": ("/v1/monitor/gemini", "Gemini"),
+    "meta_ai": ("/v1/monitor/meta-ai", "Meta AI"),
 }
 
 
@@ -208,7 +209,7 @@ class CloroAIAnswerTool(_CloroTool):
     args_schema: type[BaseModel] = CloroAIAnswerInput
     engine: Engine = Field(
         default="google_ai_mode",
-        description="The AI search engine: google_ai_mode, bing_ai_mode, chatgpt or gemini.",
+        description="The AI search engine: google_ai_mode, bing_ai_mode, chatgpt, gemini or meta_ai.",
     )
 
     def model_post_init(self, context: Any) -> None:
