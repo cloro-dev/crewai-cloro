@@ -183,6 +183,7 @@ def test_search_include_ads_without_ads(post):
         ("bing_ai_mode", "/v1/monitor/bing/aimode", "Bing AI Mode (Copilot Search in Bing)"),
         ("chatgpt", "/v1/monitor/chatgpt", "ChatGPT"),
         ("gemini", "/v1/monitor/gemini", "Gemini"),
+        ("meta_ai", "/v1/monitor/meta-ai", "Meta AI"),
     ],
 )
 @patch("crewai_cloro.tools.httpx.post")
