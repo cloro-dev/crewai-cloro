@@ -21,7 +21,7 @@ pip install crewai-cloro
 ```
 
 Get an API key at [dashboard.cloro.dev](https://dashboard.cloro.dev/api-keys?utm_source=crewai-cloro&utm_medium=byok).
-The free plan includes 500 credits each month. Set the key as `CLORO_API_KEY`, or pass `api_key=...` to a tool.
+The free plan includes up to 3,000 credits a month. Set the key as `CLORO_API_KEY`, or pass `api_key=...` to a tool.
 
 ## Usage
 
