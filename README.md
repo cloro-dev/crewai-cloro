@@ -1,6 +1,6 @@
 # crewai-cloro
 
-[CrewAI](https://www.crewai.com) tools for [cloro](https://cloro.dev/?utm_source=crewai-cloro&utm_medium=byok). cloro
+[CrewAI](https://www.crewai.com) tools for [cloro](https://cloro.com/?utm_source=crewai-cloro&utm_medium=byok). cloro
 loads the live page of a search engine or an AI assistant for a query and a country, and returns the result as
 structured data.
 
@@ -20,7 +20,7 @@ structured data.
 pip install crewai-cloro
 ```
 
-Get an API key at [dashboard.cloro.dev](https://dashboard.cloro.dev/api-keys?utm_source=crewai-cloro&utm_medium=byok).
+Get an API key at [dashboard.cloro.com](https://dashboard.cloro.com/api-keys?utm_source=crewai-cloro&utm_medium=byok).
 The free plan includes up to 3,000 credits a month. Set the key as `CLORO_API_KEY`, or pass `api_key=...` to a tool.
 
 ## Usage
@@ -94,7 +94,7 @@ uv run --python 3.12 --with crewai --with httpx --with pytest -- env PYTHONPATH=
 ```
 
 The tests mock the network. The API reference is at
-[cloro.dev/docs](https://cloro.dev/docs?utm_source=crewai-cloro&utm_medium=byok).
+[cloro.com/docs](https://cloro.com/docs?utm_source=crewai-cloro&utm_medium=byok).
 
 ## License
 
