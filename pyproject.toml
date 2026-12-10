@@ -20,7 +20,7 @@ classifiers = [
 dependencies = ["crewai>=1.0.0", "httpx>=0.27.0"]
 
 [project.urls]
-Homepage = "https://cloro.dev/?utm_source=crewai-cloro&utm_medium=byok"
+Homepage = "https://cloro.com/?utm_source=crewai-cloro&utm_medium=byok"
 Documentation = "https://github.com/cloro-dev/crewai-cloro#readme"
 Issues = "https://github.com/cloro-dev/crewai-cloro/issues"
 Source = "https://github.com/cloro-dev/crewai-cloro"

@@ -11,7 +11,7 @@ from pydantic import BaseModel, Field, PrivateAttr
 CLORO_API_BASE = "https://api.cloro.dev"
 USER_AGENT = "crewai-cloro"
 API_KEY_ENV = EnvVar(
-    name="CLORO_API_KEY", description="API key for cloro (https://dashboard.cloro.dev).", required=True
+    name="CLORO_API_KEY", description="API key for cloro (https://dashboard.cloro.com).", required=True
 )
 
 # Bing Search and Bing AI Mode refuse a query longer than this after URL encoding.
@@ -84,7 +84,7 @@ class _CloroTool(BaseTool):
         super().model_post_init(context)
         key = self.api_key or os.environ.get("CLORO_API_KEY")
         if not key:
-            raise ValueError("Set CLORO_API_KEY or pass api_key. Get a key at https://dashboard.cloro.dev")
+            raise ValueError("Set CLORO_API_KEY or pass api_key. Get a key at https://dashboard.cloro.com")
         self._key = key
 
     def _post(self, path: str, payload: dict[str, Any]) -> dict[str, Any]:
